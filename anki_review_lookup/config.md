@@ -6,3 +6,5 @@
 - `timeout_seconds`: Codex response timeout, clamped to 5–120 seconds (default 45).
 
 Use Anki Tools → Add-ons → Review Lookup for Anki → Config to edit these settings, then restart Anki. Shortcuts work only while reviewing a card. For a controller, map its buttons to these keys and to arrow keys, Tab, Space, and Escape using your controller's normal keyboard mapping software; this add-on does not access controller hardware.
+
+[Support Review Lookup on Ko-fi](https://ko-fi.com/aiexr)

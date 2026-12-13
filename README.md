@@ -42,4 +42,4 @@ The first release targets Anki desktop 26.09.5 with Qt 6. The installer and revi
 
 ## Support
 
-If Review Lookup helps with your reviews, you can [support the project on Ko-fi](https://ko-fi.com/aiexr).
+<a href="https://ko-fi.com/aiexr"><img src="docs/media/ko-fi.png" width="145" alt="Support Review Lookup on Ko-fi"></a>
